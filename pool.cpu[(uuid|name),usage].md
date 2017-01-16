@@ -1,0 +1,1 @@
+pool.cpu[(uuid|name),usage]
