@@ -1,0 +1,1 @@
+pool.mem[(uuid|name),usage]
